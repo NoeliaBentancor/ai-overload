@@ -1,0 +1,11 @@
+{
+  "hackernews": {"type": "hackernews", "name": "Hacker News", "limit": 80},
+  "feeds": [
+    {"name": "Hugging Face", "url": "https://huggingface.co/blog/feed.xml"},
+    {"name": "MIT Technology Review", "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed/"},
+    {"name": "The Verge", "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"},
+    {"name": "Ars Technica", "url": "https://arstechnica.com/ai/feed/"},
+    {"name": "TechCrunch", "url": "https://techcrunch.com/category/artificial-intelligence/feed/"},
+    {"name": "OpenAI", "url": "https://openai.com/blog/rss.xml"}
+  ]
+}

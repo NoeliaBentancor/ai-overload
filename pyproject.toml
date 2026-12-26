@@ -1,0 +1,13 @@
+[project]
+name = "ai-overload"
+version = "1.0.0"
+description = "AI Overload — arte-dato diario: la sobrecarga de noticias de IA, hecha visible"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
