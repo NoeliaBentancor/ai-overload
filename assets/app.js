@@ -1,7 +1,5 @@
 /* AI Overload — la página convierte data/news.json en arte: titulares cayendo. */
 const FALLBACK = {
-  count: 3,
-  generated_at: new Date().toISOString(),
   items: [
     { title: "El scraper de hoy no llegó — el ruido sí", url: "#", source: "AI Overload", published: null },
     { title: "Breakthrough, warning, billion, agent: las cuatro palabras del día",
@@ -21,10 +19,6 @@ const timeAgo = (iso) => {
 
 function render(data) {
   const items = Array.isArray(data?.items) ? data.items : [];
-  $("#count").textContent = data?.count ?? items.length;
-  $("#generatedAt").textContent = data?.generated_at
-    ? `Actualizado ${new Date(data.generated_at).toLocaleString("es", { dateStyle: "full", timeStyle: "short" })} UTC`
-    : "";
 
   if (!items.length) {
     $("#streams").innerHTML = '<p class="empty">Sin noticias hoy.</p>';
