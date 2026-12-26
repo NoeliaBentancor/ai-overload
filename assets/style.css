@@ -22,6 +22,14 @@ body {
   display: block;
 }
 .stream a:hover, .stream a:focus-visible { border-color: var(--accent); }
+.stream a.speaking { border-color: var(--accent); background: #1f1626; }
+#soundBtn {
+  position: fixed; right: 1rem; bottom: 1rem; z-index: 10;
+  background: #171724; color: var(--ink); border: 1px solid #33334d;
+  border-radius: 99px; padding: .6rem 1.1rem; font-size: 1rem; cursor: pointer;
+}
+#soundBtn[aria-pressed="true"] { border-color: var(--accent); font-weight: 800; }
+#soundBtn:disabled { opacity: .5; cursor: default; }
 .stream a small { color: var(--dim); display: block; font-weight: 400; }
 .empty { color: var(--dim); text-align: center; padding: 2rem 1rem; }
 
