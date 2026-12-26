@@ -4,31 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>AI OVERLOAD — el ruido que se siente</title>
-  <meta name="description" content="Un arte-dato diario: las noticias de IA de hoy, convertidas en sobrecarga. Te abrumás como el feed real.">
+  <meta name="description" content="Un arte-dato diario: las noticias de IA de hoy, cayendo sin parar.">
   <link rel="stylesheet" href="assets/style.css">
 </head>
-<body data-mood="">
+<body>
   <header class="hero">
-    <p class="kicker">Arte-dato diario · generado por un scraper, sin edición humana</p>
     <h1>AI<br>OVERLOAD</h1>
-    <p class="tagline">La teoría de la información, vivida en el cuerpo.<br>
-      Hoy, <strong id="count">…</strong> noticias de IA te están llegando a la vez.</p>
-    <div class="meters">
-      <div class="meter">
-        <span class="meter-label">Sobrecarga media del día</span>
-        <div class="bar"><div id="overloadBar" class="bar-fill"></div></div>
-        <span id="overloadValue" class="meter-value">…</span>
-      </div>
-      <div class="meter">
-        <span class="meter-label">Estado del día</span>
-        <span id="moodLabel" class="meter-value big">…</span>
-      </div>
-      <div class="meter">
-        <span class="meter-label">Desde que abriste la página</span>
-        <span id="elapsed" class="meter-value big">0s</span>
-        <span class="meter-sub">y el feed sigue.</span>
-      </div>
-    </div>
+    <p class="tagline">Hoy, <strong id="count">…</strong> noticias de IA te están llegando a la vez.</p>
     <p class="date" id="generatedAt"></p>
   </header>
 
@@ -36,47 +18,11 @@
     <div class="streams" id="streams"></div>
   </section>
 
-  <main>
-    <section aria-label="Noticias de hoy">
-      <h2>El muro, en orden</h2>
-      <div id="cards" class="cards"></div>
-    </section>
-
-    <section class="two-col">
-      <div>
-        <h2>De qué habla el mundo hoy</h2>
-        <div id="themeBars"></div>
-      </div>
-      <div>
-        <h2>Las palabras que se repiten</h2>
-        <div id="wordCloud" class="cloud"></div>
-      </div>
-    </section>
-
-    <section class="mirror" id="mirror">
-      <h2>🪞 Espejo</h2>
-      <p class="mirror-intro">¿Cómo te sentís frente a todo esto? Elegí. La página no va a fingir que es otra cosa.</p>
-      <div class="moods" role="group" aria-label="¿Cómo te sentís?">
-        <button data-mood="abrumado">😵 Abrumado/a</button>
-        <button data-mood="entusiasmado">⚡ Entusiasmado/a</button>
-        <button data-mood="cansado">😴 Cansado/a</button>
-        <button data-mood="confundido">🌀 Confundido/a</button>
-        <button data-mood="indiferente">😐 Indiferente</button>
-      </div>
-      <p id="mirrorText" class="mirror-text">Todavía no te reflejaste. Elegí un estado y el espejo responde con lo que encontró hoy.</p>
-      <button id="silenceBtn" class="silence-btn">🔇 Quiero silencio</button>
-      <div id="breath" class="breath" hidden>
-        <div class="breath-circle"></div>
-        <p>Respirá. El feed puede esperar 60 segundos. Vos no sos el feed.</p>
-      </div>
-    </section>
-
-    <footer>
-      <p>Fuentes: Hacker News · Hugging Face · MIT Technology Review · The Verge · Ars Technica · TechCrunch · OpenAI.</p>
-      <p>Scrape diario a las 09:00 UTC con GitHub Actions. Sin cookies, sin tracking, sin backend: tu estado queda solo en tu navegador.</p>
-      <p><a href="https://github.com/NoeliaBentancor/ai-overload">Ver el código</a></p>
-    </footer>
-  </main>
+  <footer>
+    <p>Fuentes: Hacker News · Hugging Face · MIT Technology Review · The Verge · Ars Technica · TechCrunch · OpenAI.</p>
+    <p>Scrape diario a las 09:00 UTC con GitHub Actions. Sin cookies, sin tracking, sin backend.</p>
+    <p><a href="https://github.com/NoeliaBentancor/ai-overload">Ver el código</a></p>
+  </footer>
   <script src="assets/app.js"></script>
 </body>
 </html>

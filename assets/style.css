@@ -1,92 +1,44 @@
 :root {
   --bg: #0a0a0f; --ink: #f2f2f5; --dim: #9a9aa8;
   --accent: #ff3d71; --accent2: #ffb020; --accent3: #35e0c8;
-  --hue: 340; --intensity: 0.6;
 }
 * { box-sizing: border-box; }
 body {
   margin: 0; background: var(--bg); color: var(--ink);
   font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
   overflow-x: hidden;
-  transition: filter .6s ease, background .6s ease;
 }
-body[data-mood="abrumado"] { --hue: 340; --accent: #ff3d71; }
-body[data-mood="entusiasmado"] { --hue: 45; --accent: #ffb020; }
-body[data-mood="cansado"] { --hue: 220; --accent: #6f8cff; }
-body[data-mood="confundido"] { --hue: 280; --accent: #c86bff; }
-body[data-mood="indiferente"] { --hue: 0; --accent: #8a8a95; }
 
-.hero { padding: 3rem 1.25rem 1.5rem; text-align: center; }
-.kicker { color: var(--accent); text-transform: uppercase; letter-spacing: .18em; font-size: .8rem; }
+.hero { padding: 2rem 1.25rem 1.25rem; text-align: center; }
 h1 {
-  font-size: clamp(4rem, 16vw, 11rem); line-height: .85; margin: .2em 0;
+  font-size: clamp(3rem, 10vw, 6rem); line-height: .85; margin: .2em 0;
   letter-spacing: -.04em; text-transform: uppercase;
-  animation: pulse calc(2.4s - var(--intensity) * 1.2s) ease-in-out infinite;
+  animation: pulse 3s ease-in-out infinite;
 }
 @keyframes pulse {
-  0%, 100% { transform: scale(1); text-shadow: 0 0 24px hsla(var(--hue), 90%, 60%, .55); }
-  50% { transform: scale(1.015); text-shadow: 0 0 44px hsla(var(--hue), 90%, 60%, .9); }
+  0%, 100% { transform: scale(1); text-shadow: 0 0 24px hsla(340, 90%, 60%, .55); }
+  50% { transform: scale(1.015); text-shadow: 0 0 44px hsla(340, 90%, 60%, .9); }
 }
 .tagline { color: var(--dim); font-size: clamp(1rem, 2.5vw, 1.3rem); }
-.meters { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; margin: 2rem 0 1rem; }
-.meter { background: #12121a; border: 1px solid #26263a; padding: 1rem 1.25rem; border-radius: 14px; min-width: 220px; }
-.meter-label { display: block; color: var(--dim); font-size: .75rem; text-transform: uppercase; letter-spacing: .12em; }
-.meter-value { font-size: 1.6rem; font-weight: 800; }
-.meter-value.big { text-transform: capitalize; }
-.meter-sub { display: block; color: var(--dim); font-size: .85rem; }
-.bar { height: 10px; background: #23233a; border-radius: 99px; overflow: hidden; margin: .6rem 0; }
-.bar-fill { height: 100%; width: 0; background: linear-gradient(90deg, var(--accent3), var(--accent2), var(--accent)); transition: width 1s ease; }
+.date { color: var(--dim); font-size: .9rem; }
 
 .wall { overflow: hidden; border-block: 1px solid #26263a; background: #0d0d15; }
-.streams { display: flex; gap: 1rem; padding: 1rem 0; }
-.stream { flex: 1; overflow: hidden; height: 240px; mask-image: linear-gradient(black 70%, transparent); }
+.streams { display: flex; gap: 1rem; padding: 1rem 0; height: 100svh; }
+.stream { flex: 1; overflow: hidden; height: 100%; mask-image: linear-gradient(black 70%, transparent); }
 .stream-inner { display: flex; flex-direction: column; gap: .6rem; animation: fall linear infinite; }
 .stream.reverse .stream-inner { animation-direction: reverse; }
+.stream:hover .stream-inner, .stream:focus-within .stream-inner { animation-play-state: paused; }
 @keyframes fall { from { transform: translateY(0); } to { transform: translateY(-50%); } }
 .stream a {
   color: var(--ink); text-decoration: none; font-weight: 600; font-size: .95rem;
   background: #171724; border: 1px solid #26263a; padding: .6rem .8rem; border-radius: 10px;
   display: block;
 }
+.stream a:hover, .stream a:focus-visible { border-color: var(--accent); }
 .stream a small { color: var(--dim); display: block; font-weight: 400; }
+.empty { color: var(--dim); text-align: center; padding: 2rem 1rem; }
 
-main { max-width: 1100px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
-h2 { text-transform: uppercase; letter-spacing: .08em; }
-.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1rem; }
-.card { background: #12121a; border: 1px solid #26263a; border-radius: 14px; padding: 1rem 1.1rem; }
-.card:hover { border-color: var(--accent); }
-.card a { color: var(--ink); text-decoration: none; font-weight: 700; line-height: 1.35; }
-.card .meta { color: var(--dim); font-size: .85rem; margin: .5rem 0; }
-.card .intensity { height: 6px; background: #23233a; border-radius: 99px; overflow: hidden; }
-.card .intensity i { display: block; height: 100%; background: var(--accent); }
-.chips { display: flex; flex-wrap: wrap; gap: .35rem; margin-top: .6rem; }
-.chips span { font-size: .72rem; border: 1px solid #33334d; border-radius: 99px; padding: .15rem .55rem; color: var(--dim); }
-
-.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: 3rem; }
-@media (max-width: 720px) { .two-col { grid-template-columns: 1fr; } }
-.theme-row { display: grid; grid-template-columns: 130px 1fr 2rem; gap: .6rem; align-items: center; margin: .5rem 0; }
-.theme-row .bar { margin: 0; }
-.cloud span { display: inline-block; margin: .25rem; font-weight: 800; color: var(--accent); }
-
-.mirror { margin-top: 3rem; background: #12121a; border: 1px solid var(--accent); border-radius: 18px; padding: 1.5rem; text-align: center; }
-.moods { display: flex; flex-wrap: wrap; gap: .6rem; justify-content: center; }
-.moods button, .silence-btn {
-  background: #171724; color: var(--ink); border: 1px solid #33334d; border-radius: 99px;
-  padding: .6rem 1.1rem; font-size: 1rem; cursor: pointer;
-}
-.moods button.active { background: var(--accent); color: #0a0a0f; border-color: var(--accent); font-weight: 800; }
-.mirror-text { font-size: clamp(1.1rem, 3vw, 1.5rem); line-height: 1.5; max-width: 700px; margin: 1.5rem auto; }
-.breath-circle {
-  width: 140px; height: 140px; margin: 1rem auto; border-radius: 50%;
-  background: radial-gradient(circle, var(--accent3), transparent 70%);
-  animation: breath 8s ease-in-out infinite;
-}
-@keyframes breath { 0%, 100% { transform: scale(.7); opacity: .6; } 50% { transform: scale(1.1); opacity: 1; } }
-
-body.silence { filter: grayscale(.85) brightness(.92); }
-body.silence .streams, body.silence h1 { animation-play-state: paused; }
-body.silence .wall { display: none; }
-footer { margin-top: 4rem; color: var(--dim); text-align: center; font-size: .9rem; }
+footer { margin-top: 2rem; color: var(--dim); text-align: center; font-size: .9rem; padding-bottom: 3rem; }
 footer a { color: var(--accent); }
 
 @media (prefers-reduced-motion: reduce) {
