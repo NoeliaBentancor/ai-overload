@@ -1,0 +1,546 @@
+{
+  "generated_at": "2026-12-28T19:49:07.933132+00:00",
+  "count": 40,
+  "average_overload": 38.6,
+  "mood": "tranquila",
+  "themes": [
+    {
+      "theme": "modelos",
+      "count": 4
+    },
+    {
+      "theme": "regulación",
+      "count": 3
+    },
+    {
+      "theme": "miedo y ética",
+      "count": 3
+    },
+    {
+      "theme": "agentes",
+      "count": 2
+    },
+    {
+      "theme": "dinero",
+      "count": 2
+    },
+    {
+      "theme": "avances",
+      "count": 1
+    }
+  ],
+  "top_words": [
+    {
+      "word": "claude",
+      "count": 4
+    },
+    {
+      "word": "year",
+      "count": 4
+    },
+    {
+      "word": "anthropic",
+      "count": 4
+    },
+    {
+      "word": "desktop",
+      "count": 3
+    },
+    {
+      "word": "users",
+      "count": 3
+    },
+    {
+      "word": "trump",
+      "count": 3
+    },
+    {
+      "word": "security",
+      "count": 3
+    },
+    {
+      "word": "federal",
+      "count": 3
+    },
+    {
+      "word": "might",
+      "count": 2
+    },
+    {
+      "word": "export",
+      "count": 2
+    },
+    {
+      "word": "bill",
+      "count": 2
+    },
+    {
+      "word": "laptop",
+      "count": 2
+    },
+    {
+      "word": "humans",
+      "count": 2
+    },
+    {
+      "word": "engineer",
+      "count": 2
+    },
+    {
+      "word": "neural",
+      "count": 2
+    },
+    {
+      "word": "nets",
+      "count": 2
+    },
+    {
+      "word": "warns",
+      "count": 2
+    },
+    {
+      "word": "chip",
+      "count": 2
+    },
+    {
+      "word": "says",
+      "count": 2
+    },
+    {
+      "word": "video",
+      "count": 2
+    }
+  ],
+  "reflection": "Hoy aparecieron 40 señales de IA en las fuentes que miramos. El día está dominado por: modelos, regulación, miedo y ética. Si sentís ruido, cansancio o euforia, no es solo tu cabeza: es el volumen del mundo. El feed no espera a que termines de leer.",
+  "items": [
+    {
+      "id": "f18a76e049db",
+      "title": "What Will Enter the Public Domain in 2027?",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "source": "Hacker News",
+      "published": "2026-12-28T19:39:32+00:00",
+      "summary": "12 puntos · 0 comentarios",
+      "themes": [],
+      "overload": 40
+    },
+    {
+      "id": "a960f28cf8bd",
+      "title": "Claude Desktop ran hidden system checks on users' PCs",
+      "url": "https://www.neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs/",
+      "source": "Hacker News",
+      "published": "2026-12-28T18:51:26+00:00",
+      "summary": "10 puntos · 0 comentarios",
+      "themes": [],
+      "overload": 40
+    },
+    {
+      "id": "98ab02775c76",
+      "title": "Chemical from car tires might disrupt human brain cells and promote dementia",
+      "url": "https://www.psypost.org/a-common-chemical-from-car-tires-might-disrupt-human-brain-cells-and-promote-dementia/",
+      "source": "Hacker News",
+      "published": "2026-12-28T18:07:30+00:00",
+      "summary": "23 puntos · 2 comentarios",
+      "themes": [],
+      "overload": 40
+    },
+    {
+      "id": "26bdf6219038",
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "source": "Hacker News",
+      "published": "2026-12-28T18:06:20+00:00",
+      "summary": "58 puntos · 10 comentarios",
+      "themes": [],
+      "overload": 40
+    },
+    {
+      "id": "5a5a3ce35c17",
+      "title": "I’m ready to hand my inbox over to AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "source": "The Verge",
+      "published": "2026-12-28T16:33:04+00:00",
+      "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely wort",
+      "themes": [],
+      "overload": 40
+    },
+    {
+      "id": "cff45173d541",
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "source": "The Verge",
+      "published": "2026-12-28T15:13:10+00:00",
+      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legisla",
+      "themes": [
+        "regulación"
+      ],
+      "overload": 43
+    },
+    {
+      "id": "ef8ec742d78d",
+      "title": "2026 was the year that AI changed security forever",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "source": "Ars Technica",
+      "published": "2026-12-28T13:00:38+00:00",
+      "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+      "themes": [],
+      "overload": 40
+    },
+    {
+      "id": "386702407a1f",
+      "title": "Sinclair's Mysterious Japanese Laptop",
+      "url": "https://nemanjatrifunovic.substack.com/p/sinclairs-mysterious-japanese-laptop",
+      "source": "Hacker News",
+      "published": "2026-12-28T12:41:24+00:00",
+      "summary": "12 puntos · 1 comentarios",
+      "themes": [],
+      "overload": 40
+    },
+    {
+      "id": "ebb8d22bd293",
+      "title": "SomebodyGPT – Humans Replace AI",
+      "url": "https://somebodygpt.com/",
+      "source": "Hacker News",
+      "published": "2026-12-28T12:39:41+00:00",
+      "summary": "351 puntos · 162 comentarios",
+      "themes": [
+        "miedo y ética"
+      ],
+      "overload": 43
+    },
+    {
+      "id": "cd9c7ff0f350",
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "source": "Hacker News",
+      "published": "2026-12-28T12:36:17+00:00",
+      "summary": "1372 puntos · 435 comentarios",
+      "themes": [
+        "regulación"
+      ],
+      "overload": 53
+    },
+    {
+      "id": "49ddc422e2a7",
+      "title": "US launches airstrikes on Cuba",
+      "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+      "source": "Hacker News",
+      "published": "2026-12-28T07:39:31+00:00",
+      "summary": "579 puntos · 1575 comentarios",
+      "themes": [
+        "avances"
+      ],
+      "overload": 43
+    },
+    {
+      "id": "35cba165aeed",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "source": "Hacker News",
+      "published": "2026-12-28T02:32:15+00:00",
+      "summary": "2483 puntos · 688 comentarios",
+      "themes": [],
+      "overload": 40
+    },
+    {
+      "id": "a22bfa4272c0",
+      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+      "url": "https://echo.ls/smb1-ace/",
+      "source": "Hacker News",
+      "published": "2026-12-28T00:21:13+00:00",
+      "summary": "108 puntos · 30 comentarios",
+      "themes": [],
+      "overload": 40
+    },
+    {
+      "id": "72209a6e923f",
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "source": "Hacker News",
+      "published": "2026-12-28T00:19:36+00:00",
+      "summary": "178 puntos · 139 comentarios",
+      "themes": [],
+      "overload": 40
+    },
+    {
+      "id": "5cab52185447",
+      "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+      "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+      "source": "Hacker News",
+      "published": "2026-12-27T23:05:55+00:00",
+      "summary": "561 puntos · 408 comentarios",
+      "themes": [],
+      "overload": 40
+    },
+    {
+      "id": "7f5263816587",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "source": "TechCrunch",
+      "published": "2026-12-27T22:15:00+00:00",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "themes": [
+        "modelos"
+      ],
+      "overload": 43
+    },
+    {
+      "id": "20ffc8394e14",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "source": "TechCrunch",
+      "published": "2026-12-27T19:32:22+00:00",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "themes": [],
+      "overload": 35
+    },
+    {
+      "id": "c35754e170ee",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "source": "TechCrunch",
+      "published": "2026-12-27T17:00:00+00:00",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "themes": [],
+      "overload": 35
+    },
+    {
+      "id": "61370bd397a6",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "source": "TechCrunch",
+      "published": "2026-12-26T21:30:32+00:00",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "themes": [],
+      "overload": 35
+    },
+    {
+      "id": "c342217317bf",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "source": "TechCrunch",
+      "published": "2026-12-26T18:25:12+00:00",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "themes": [
+        "regulación"
+      ],
+      "overload": 48
+    },
+    {
+      "id": "12a134bb4693",
+      "title": "Neural nets, fluids and splats on a 1988 console [video]",
+      "url": "https://twitter.com/gandamu_ml/status/2136341459129565560",
+      "source": "Hacker News",
+      "published": "2026-12-26T16:54:35+00:00",
+      "summary": "46 puntos · 7 comentarios",
+      "themes": [],
+      "overload": 35
+    },
+    {
+      "id": "45cdc552181d",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "source": "Hacker News",
+      "published": "2026-12-26T16:19:19+00:00",
+      "summary": "1195 puntos · 474 comentarios",
+      "themes": [
+        "modelos"
+      ],
+      "overload": 38
+    },
+    {
+      "id": "ffe6db58d84e",
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "source": "The Verge",
+      "published": "2026-12-26T02:00:37+00:00",
+      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to co",
+      "themes": [],
+      "overload": 35
+    },
+    {
+      "id": "b41328d61c54",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch",
+      "published": "2026-12-25T23:25:29+00:00",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "themes": [],
+      "overload": 35
+    },
+    {
+      "id": "125c1291bcb9",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "source": "TechCrunch",
+      "published": "2026-12-24T22:32:42+00:00",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "themes": [
+        "agentes"
+      ],
+      "overload": 38
+    },
+    {
+      "id": "3a72219d3dbc",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "source": "The Verge",
+      "published": "2026-12-24T16:13:17+00:00",
+      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having ",
+      "themes": [],
+      "overload": 35
+    },
+    {
+      "id": "f04b1baec72b",
+      "title": "Why tech made us feel insane this year",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "source": "TechCrunch",
+      "published": "2026-12-24T16:01:28+00:00",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "themes": [],
+      "overload": 35
+    },
+    {
+      "id": "a185b8617d74",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "source": "TechCrunch",
+      "published": "2026-12-24T15:00:00+00:00",
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "themes": [],
+      "overload": 35
+    },
+    {
+      "id": "82d3a79dd2bc",
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "source": "The Verge",
+      "published": "2026-12-24T13:08:03+00:00",
+      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting f",
+      "themes": [],
+      "overload": 35
+    },
+    {
+      "id": "378de2b5c4d2",
+      "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
+      "url": "https://github.com/LewisOrton/tailremote",
+      "source": "Hacker News",
+      "published": "2026-12-24T12:27:54+00:00",
+      "summary": "151 puntos · 46 comentarios",
+      "themes": [],
+      "overload": 35
+    },
+    {
+      "id": "70b6a6367853",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "source": "The Verge",
+      "published": "2026-12-24T10:50:37+00:00",
+      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing",
+      "themes": [
+        "modelos"
+      ],
+      "overload": 38
+    },
+    {
+      "id": "85040f7b2560",
+      "title": "AI is giving people an extreme case of future shock",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-24T10:00:00+00:00",
+      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away,",
+      "themes": [],
+      "overload": 35
+    },
+    {
+      "id": "d725068dc772",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "source": "TechCrunch",
+      "published": "2026-12-23T22:19:38+00:00",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "themes": [
+        "miedo y ética"
+      ],
+      "overload": 38
+    },
+    {
+      "id": "e6b031edacd4",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "source": "TechCrunch",
+      "published": "2026-12-23T18:51:10+00:00",
+      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+      "themes": [
+        "agentes"
+      ],
+      "overload": 38
+    },
+    {
+      "id": "576ea6697707",
+      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+      "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+      "source": "Ars Technica",
+      "published": "2026-12-23T18:30:32+00:00",
+      "summary": "Without good prompts, AI writes too many words too quickly.",
+      "themes": [],
+      "overload": 35
+    },
+    {
+      "id": "d3cd5d84a6bb",
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "source": "TechCrunch",
+      "published": "2026-12-23T18:12:10+00:00",
+      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "themes": [],
+      "overload": 35
+    },
+    {
+      "id": "9cddf240f699",
+      "title": "The year AI broke our faith in the written world",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "source": "The Verge",
+      "published": "2026-12-23T18:06:53+00:00",
+      "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of u",
+      "themes": [],
+      "overload": 35
+    },
+    {
+      "id": "8c559124acce",
+      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+      "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+      "source": "Ars Technica",
+      "published": "2026-12-23T17:22:03+00:00",
+      "summary": "Feared China crackdown on rare earths could slow chip production globally.",
+      "themes": [
+        "modelos"
+      ],
+      "overload": 38
+    },
+    {
+      "id": "5a9800605d49",
+      "title": "See the data behind our investigation of deaths at the border",
+      "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-23T17:00:00+00:00",
+      "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for othe",
+      "themes": [
+        "dinero"
+      ],
+      "overload": 38
+    },
+    {
+      "id": "52d1500161dc",
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-23T17:00:00+00:00",
+      "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexic",
+      "themes": [
+        "dinero",
+        "miedo y ética"
+      ],
+      "overload": 41
+    }
+  ]
+}
