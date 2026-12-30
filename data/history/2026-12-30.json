@@ -1,0 +1,552 @@
+{
+  "generated_at": "2026-12-30T16:50:50.652960+00:00",
+  "count": 40,
+  "average_overload": 38.1,
+  "mood": "tranquila",
+  "themes": [
+    {
+      "theme": "modelos",
+      "count": 6
+    },
+    {
+      "theme": "regulación",
+      "count": 3
+    },
+    {
+      "theme": "dinero",
+      "count": 2
+    },
+    {
+      "theme": "robótica",
+      "count": 2
+    },
+    {
+      "theme": "avances",
+      "count": 1
+    },
+    {
+      "theme": "miedo y ética",
+      "count": 1
+    },
+    {
+      "theme": "agentes",
+      "count": 1
+    }
+  ],
+  "top_words": [
+    {
+      "word": "claude",
+      "count": 6
+    },
+    {
+      "word": "your",
+      "count": 5
+    },
+    {
+      "word": "google",
+      "count": 4
+    },
+    {
+      "word": "model",
+      "count": 3
+    },
+    {
+      "word": "show",
+      "count": 3
+    },
+    {
+      "word": "powered",
+      "count": 2
+    },
+    {
+      "word": "anthropic",
+      "count": 2
+    },
+    {
+      "word": "building",
+      "count": 2
+    },
+    {
+      "word": "gemini",
+      "count": 2
+    },
+    {
+      "word": "code",
+      "count": 2
+    },
+    {
+      "word": "build",
+      "count": 2
+    },
+    {
+      "word": "them",
+      "count": 2
+    },
+    {
+      "word": "feature",
+      "count": 2
+    },
+    {
+      "word": "beating",
+      "count": 2
+    },
+    {
+      "word": "neural",
+      "count": 2
+    },
+    {
+      "word": "silently",
+      "count": 2
+    },
+    {
+      "word": "meta",
+      "count": 2
+    },
+    {
+      "word": "been",
+      "count": 2
+    },
+    {
+      "word": "chief",
+      "count": 2
+    },
+    {
+      "word": "humans",
+      "count": 2
+    }
+  ],
+  "reflection": "Hoy aparecieron 40 señales de IA en las fuentes que miramos. El día está dominado por: modelos, regulación, dinero. Si sentís ruido, cansancio o euforia, no es solo tu cabeza: es el volumen del mundo. El feed no espera a que termines de leer.",
+  "items": [
+    {
+      "id": "b693adb911cd",
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "source": "The Verge",
+      "published": "2026-12-30T16:07:27+00:00",
+      "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery ",
+      "themes": [],
+      "overload": 40
+    },
+    {
+      "id": "141cc570c43f",
+      "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+      "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
+      "source": "Hacker News",
+      "published": "2026-12-30T15:42:51+00:00",
+      "summary": "17 puntos · 8 comentarios",
+      "themes": [],
+      "overload": 40
+    },
+    {
+      "id": "fd4f1e2541cf",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "source": "TechCrunch",
+      "published": "2026-12-30T15:27:00+00:00",
+      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "themes": [],
+      "overload": 40
+    },
+    {
+      "id": "b5b2d6057599",
+      "title": "Anthropic is building a program to get right wing medias on board",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yx9zvt/anthropic_is_building_a_program_to_get_rightwing/",
+      "source": "Hacker News",
+      "published": "2026-12-30T15:05:26+00:00",
+      "summary": "19 puntos · 3 comentarios",
+      "themes": [],
+      "overload": 40
+    },
+    {
+      "id": "8fc32d896660",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "source": "The Verge",
+      "published": "2026-12-30T14:28:47+00:00",
+      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is workin",
+      "themes": [
+        "dinero"
+      ],
+      "overload": 43
+    },
+    {
+      "id": "51a741208226",
+      "title": "Claude is refusing to do a ton of math now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "source": "Hacker News",
+      "published": "2026-12-30T12:10:02+00:00",
+      "summary": "48 puntos · 15 comentarios",
+      "themes": [],
+      "overload": 40
+    },
+    {
+      "id": "330ca0827c4c",
+      "title": "I build dependencies for a living. AI is making me remove them",
+      "url": "https://coreui.io/blog/ai-is-making-me-remove-dependencies/",
+      "source": "Hacker News",
+      "published": "2026-12-30T11:52:05+00:00",
+      "summary": "3 puntos · 0 comentarios",
+      "themes": [],
+      "overload": 40
+    },
+    {
+      "id": "883136570bdb",
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "source": "The Verge",
+      "published": "2026-12-30T11:00:48+00:00",
+      "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from ",
+      "themes": [
+        "avances"
+      ],
+      "overload": 43
+    },
+    {
+      "id": "3d555aef275b",
+      "title": "Beating Neural Nets with Code",
+      "url": "https://trinkle23897.github.io/beating-neural-nets/",
+      "source": "Hacker News",
+      "published": "2026-12-30T06:35:19+00:00",
+      "summary": "237 puntos · 84 comentarios",
+      "themes": [],
+      "overload": 40
+    },
+    {
+      "id": "c8c4d7fcfaf9",
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "source": "Hacker News",
+      "published": "2026-12-30T04:39:27+00:00",
+      "summary": "1080 puntos · 476 comentarios",
+      "themes": [
+        "miedo y ética"
+      ],
+      "overload": 43
+    },
+    {
+      "id": "c990b185b83d",
+      "title": "ChatGPT is not your friend",
+      "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "source": "Hacker News",
+      "published": "2026-12-30T01:09:28+00:00",
+      "summary": "245 puntos · 276 comentarios",
+      "themes": [],
+      "overload": 40
+    },
+    {
+      "id": "307960b2b700",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "source": "TechCrunch",
+      "published": "2026-12-30T00:02:26+00:00",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "themes": [],
+      "overload": 40
+    },
+    {
+      "id": "38c697830291",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "source": "TechCrunch",
+      "published": "2026-12-29T23:23:56+00:00",
+      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "themes": [],
+      "overload": 40
+    },
+    {
+      "id": "1e753c59111c",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "source": "The Verge",
+      "published": "2026-12-29T23:02:50+00:00",
+      "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times",
+      "themes": [],
+      "overload": 40
+    },
+    {
+      "id": "05ae997afa85",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "source": "TechCrunch",
+      "published": "2026-12-29T20:15:00+00:00",
+      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "themes": [
+        "robótica"
+      ],
+      "overload": 43
+    },
+    {
+      "id": "40ca5041fcdd",
+      "title": "Small, quirky, needy: building language models from scratch [video]",
+      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "source": "Hacker News",
+      "published": "2026-12-29T16:30:26+00:00",
+      "summary": "291 puntos · 42 comentarios",
+      "themes": [
+        "modelos"
+      ],
+      "overload": 38
+    },
+    {
+      "id": "1b541ee49c95",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "source": "TechCrunch",
+      "published": "2026-12-29T16:05:00+00:00",
+      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "themes": [
+        "dinero",
+        "robótica"
+      ],
+      "overload": 41
+    },
+    {
+      "id": "123a25d23195",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "url": "https://github.com/simeronAI/marlin",
+      "source": "Hacker News",
+      "published": "2026-12-29T15:45:09+00:00",
+      "summary": "577 puntos · 147 comentarios",
+      "themes": [
+        "modelos"
+      ],
+      "overload": 38
+    },
+    {
+      "id": "74533c66aa4e",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "source": "TechCrunch",
+      "published": "2026-12-29T15:45:00+00:00",
+      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+      "themes": [],
+      "overload": 35
+    },
+    {
+      "id": "1793e689ddbe",
+      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+      "url": "https://kantiai.com/",
+      "source": "Hacker News",
+      "published": "2026-12-29T14:34:56+00:00",
+      "summary": "242 puntos · 88 comentarios",
+      "themes": [
+        "modelos"
+      ],
+      "overload": 38
+    },
+    {
+      "id": "96e2a92300be",
+      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+      "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+      "source": "Hacker News",
+      "published": "2026-12-29T14:26:54+00:00",
+      "summary": "994 puntos · 438 comentarios",
+      "themes": [
+        "regulación"
+      ],
+      "overload": 38
+    },
+    {
+      "id": "4ba18e54e15e",
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "source": "The Verge",
+      "published": "2026-12-29T14:17:59+00:00",
+      "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordabilit",
+      "themes": [],
+      "overload": 35
+    },
+    {
+      "id": "410813efb31a",
+      "title": "PlayStation has been training AI on your personal data for months",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "source": "The Verge",
+      "published": "2026-12-29T14:14:03+00:00",
+      "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation",
+      "themes": [
+        "modelos"
+      ],
+      "overload": 38
+    },
+    {
+      "id": "8b9d52501178",
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "source": "Hacker News",
+      "published": "2026-12-29T11:37:46+00:00",
+      "summary": "716 puntos · 419 comentarios",
+      "themes": [
+        "regulación"
+      ],
+      "overload": 38
+    },
+    {
+      "id": "ed9098a7bc84",
+      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+      "url": "https://github.com/colombo-77/trapman",
+      "source": "Hacker News",
+      "published": "2026-12-29T11:30:35+00:00",
+      "summary": "169 puntos · 46 comentarios",
+      "themes": [
+        "agentes"
+      ],
+      "overload": 38
+    },
+    {
+      "id": "5f7be6b405c8",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "source": "The Verge",
+      "published": "2026-12-29T11:11:29+00:00",
+      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finc",
+      "themes": [],
+      "overload": 35
+    },
+    {
+      "id": "1a1c1dac64a9",
+      "title": "An image diffusion model inside a font",
+      "url": "https://glyphs.maxbridgland.com/",
+      "source": "Hacker News",
+      "published": "2026-12-29T06:07:01+00:00",
+      "summary": "54 puntos · 8 comentarios",
+      "themes": [
+        "modelos"
+      ],
+      "overload": 38
+    },
+    {
+      "id": "f8a32ce4d7ae",
+      "title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
+      "url": "https://melb.now/",
+      "source": "Hacker News",
+      "published": "2026-12-29T05:12:17+00:00",
+      "summary": "132 puntos · 60 comentarios",
+      "themes": [],
+      "overload": 35
+    },
+    {
+      "id": "e348331de84c",
+      "title": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "source": "Hacker News",
+      "published": "2026-12-29T01:18:53+00:00",
+      "summary": "1108 puntos · 774 comentarios",
+      "themes": [],
+      "overload": 35
+    },
+    {
+      "id": "758f553da310",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "source": "TechCrunch",
+      "published": "2026-12-28T22:30:28+00:00",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "themes": [],
+      "overload": 35
+    },
+    {
+      "id": "f1ea883f1206",
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "source": "TechCrunch",
+      "published": "2026-12-28T21:27:00+00:00",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "themes": [],
+      "overload": 35
+    },
+    {
+      "id": "20ef8f16fc8b",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "source": "TechCrunch",
+      "published": "2026-12-28T20:33:01+00:00",
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "themes": [],
+      "overload": 35
+    },
+    {
+      "id": "d59403fd4f35",
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "source": "The Verge",
+      "published": "2026-12-28T19:59:20+00:00",
+      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested",
+      "themes": [],
+      "overload": 35
+    },
+    {
+      "id": "cff45173d541",
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "source": "The Verge",
+      "published": "2026-12-28T15:13:10+00:00",
+      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legisla",
+      "themes": [
+        "regulación"
+      ],
+      "overload": 38
+    },
+    {
+      "id": "ef8ec742d78d",
+      "title": "2026 was the year that AI changed security forever",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "source": "Ars Technica",
+      "published": "2026-12-28T13:00:38+00:00",
+      "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+      "themes": [],
+      "overload": 35
+    },
+    {
+      "id": "7f5263816587",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "source": "TechCrunch",
+      "published": "2026-12-27T22:15:00+00:00",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "themes": [
+        "modelos"
+      ],
+      "overload": 38
+    },
+    {
+      "id": "fc261f44ef42",
+      "title": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
+      "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
+      "source": "Hacker News",
+      "published": "2026-12-27T20:21:44+00:00",
+      "summary": "88 puntos · 56 comentarios",
+      "themes": [],
+      "overload": 35
+    },
+    {
+      "id": "20ffc8394e14",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "source": "TechCrunch",
+      "published": "2026-12-27T19:32:22+00:00",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "themes": [],
+      "overload": 35
+    },
+    {
+      "id": "c35754e170ee",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "source": "TechCrunch",
+      "published": "2026-12-27T17:00:00+00:00",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "themes": [],
+      "overload": 35
+    },
+    {
+      "id": "61370bd397a6",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "source": "TechCrunch",
+      "published": "2026-12-26T21:30:32+00:00",
+      "summary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "themes": [],
+      "overload": 35
+    }
+  ]
+}
