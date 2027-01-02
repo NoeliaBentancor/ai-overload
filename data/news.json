@@ -1,20 +1,16 @@
 {
-  "generated_at": "2027-01-01T17:08:48.069896+00:00",
+  "generated_at": "2027-01-02T15:59:38.239479+00:00",
   "count": 40,
-  "average_overload": 38.9,
+  "average_overload": 38.3,
   "mood": "tranquila",
   "themes": [
     {
       "theme": "modelos",
-      "count": 5
+      "count": 7
     },
     {
       "theme": "dinero",
       "count": 3
-    },
-    {
-      "theme": "agentes",
-      "count": 2
     },
     {
       "theme": "robótica",
@@ -25,29 +21,41 @@
       "count": 1
     },
     {
-      "theme": "avances",
+      "theme": "regulación",
       "count": 1
     },
     {
-      "theme": "regulación",
+      "theme": "agentes",
+      "count": 1
+    },
+    {
+      "theme": "avances",
       "count": 1
     }
   ],
   "top_words": [
     {
-      "word": "data",
-      "count": 3
-    },
-    {
-      "word": "claude",
-      "count": 3
-    },
-    {
-      "word": "humans",
-      "count": 3
-    },
-    {
       "word": "your",
+      "count": 6
+    },
+    {
+      "word": "more",
+      "count": 4
+    },
+    {
+      "word": "data",
+      "count": 4
+    },
+    {
+      "word": "model",
+      "count": 3
+    },
+    {
+      "word": "says",
+      "count": 3
+    },
+    {
+      "word": "open",
       "count": 3
     },
     {
@@ -55,68 +63,166 @@
       "count": 3
     },
     {
-      "word": "says",
+      "word": "just",
       "count": 2
     },
     {
-      "word": "sent",
+      "word": "running",
       "count": 2
     },
     {
-      "word": "local",
+      "word": "anthropic",
       "count": 2
     },
     {
-      "word": "show",
+      "word": "claude",
       "count": 2
     },
     {
-      "word": "model",
+      "word": "chat",
       "count": 2
     },
     {
-      "word": "agents",
+      "word": "location",
       "count": 2
     },
     {
-      "word": "biggest",
+      "word": "public",
       "count": 2
     },
     {
-      "word": "scientific",
+      "word": "domain",
       "count": 2
     },
     {
-      "word": "open",
+      "word": "year",
       "count": 2
     },
     {
-      "word": "word",
+      "word": "private",
       "count": 2
     },
     {
-      "word": "code",
+      "word": "work",
       "count": 2
     },
     {
-      "word": "training",
+      "word": "control",
       "count": 2
     },
     {
-      "word": "another",
-      "count": 2
-    },
-    {
-      "word": "meta",
-      "count": 2
-    },
-    {
-      "word": "been",
+      "word": "game",
       "count": 2
     }
   ],
-  "reflection": "Hoy aparecieron 40 señales de IA en las fuentes que miramos. El día está dominado por: modelos, dinero, agentes. Si sentís ruido, cansancio o euforia, no es solo tu cabeza: es el volumen del mundo. El feed no espera a que termines de leer.",
+  "reflection": "Hoy aparecieron 40 señales de IA en las fuentes que miramos. El día está dominado por: modelos, dinero, robótica. Si sentís ruido, cansancio o euforia, no es solo tu cabeza: es el volumen del mundo. El feed no espera a que termines de leer.",
   "items": [
+    {
+      "id": "897820e72e18",
+      "title": "France Wants More ID Checks. Its ID Agency Just Got Hacked. Again",
+      "url": "https://reclaimthenet.org/france-ants-id-agency-hacked-again-social-media-id-checks",
+      "source": "Hacker News",
+      "published": "2027-01-02T15:42:35+00:00",
+      "summary": "21 puntos · 1 comentarios",
+      "themes": [],
+      "overload": 40
+    },
+    {
+      "id": "476caccb9879",
+      "title": "Old Dell Optiplex running 27B model at 15 tps",
+      "url": "https://blog.georgovassilis.com/2026/12/31/dell-optiplex-9010-as-an-ai-server/",
+      "source": "Hacker News",
+      "published": "2027-01-02T15:19:13+00:00",
+      "summary": "21 puntos · 15 comentarios",
+      "themes": [
+        "modelos"
+      ],
+      "overload": 43
+    },
+    {
+      "id": "4423025a1458",
+      "title": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+      "source": "Hacker News",
+      "published": "2027-01-02T15:07:19+00:00",
+      "summary": "10 puntos · 1 comentarios",
+      "themes": [],
+      "overload": 40
+    },
+    {
+      "id": "bce0d2bb6e56",
+      "title": "Public Domain Day 2027",
+      "url": "https://publicdomainreview.org/blog/2027/01/public-domain-day-2027/",
+      "source": "Hacker News",
+      "published": "2027-01-02T11:30:28+00:00",
+      "summary": "5 puntos · 0 comentarios",
+      "themes": [],
+      "overload": 40
+    },
+    {
+      "id": "aafb8bd68d2a",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "source": "Hacker News",
+      "published": "2027-01-02T01:14:47+00:00",
+      "summary": "380 puntos · 188 comentarios",
+      "themes": [
+        "modelos"
+      ],
+      "overload": 43
+    },
+    {
+      "id": "866a936d2cbc",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "source": "The Verge",
+      "published": "2027-01-01T21:55:18+00:00",
+      "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually a",
+      "themes": [],
+      "overload": 40
+    },
+    {
+      "id": "ba50380dafc2",
+      "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+      "url": "https://spacexsi.com/legal/terms-of-service",
+      "source": "Hacker News",
+      "published": "2027-01-01T21:44:14+00:00",
+      "summary": "366 puntos · 71 comentarios",
+      "themes": [],
+      "overload": 40
+    },
+    {
+      "id": "0869366599d4",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "source": "Hacker News",
+      "published": "2027-01-01T20:54:03+00:00",
+      "summary": "282 puntos · 52 comentarios",
+      "themes": [],
+      "overload": 40
+    },
+    {
+      "id": "6ca09cb756d4",
+      "title": "Fil-C's Legacy Capability Models",
+      "url": "https://fil-c.org/legacy_capability_models",
+      "source": "Hacker News",
+      "published": "2027-01-01T20:03:12+00:00",
+      "summary": "67 puntos · 3 comentarios",
+      "themes": [
+        "modelos"
+      ],
+      "overload": 43
+    },
+    {
+      "id": "ab2c18cb3db2",
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "source": "TechCrunch",
+      "published": "2027-01-01T18:00:00+00:00",
+      "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "themes": [],
+      "overload": 40
+    },
     {
       "id": "84992e71ae9f",
       "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
@@ -128,26 +234,24 @@
       "overload": 40
     },
     {
+      "id": "b7c7ef1c4427",
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "source": "Hacker News",
+      "published": "2027-01-01T16:38:30+00:00",
+      "summary": "331 puntos · 118 comentarios",
+      "themes": [],
+      "overload": 40
+    },
+    {
       "id": "9f820c21494a",
       "title": "Crusader Kings III and AI Use",
       "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
       "source": "Hacker News",
       "published": "2027-01-01T16:24:32+00:00",
-      "summary": "12 puntos · 0 comentarios",
+      "summary": "120 puntos · 159 comentarios",
       "themes": [],
       "overload": 40
-    },
-    {
-      "id": "bfc3d87dc2d6",
-      "title": "Grok/Cursor collects prompts sent to local models. Can train on them by default",
-      "url": "https://awfulaitools.com/blog2",
-      "source": "Hacker News",
-      "published": "2027-01-01T15:59:54+00:00",
-      "summary": "7 puntos · 0 comentarios",
-      "themes": [
-        "modelos"
-      ],
-      "overload": 43
     },
     {
       "id": "4db3c5b99318",
@@ -155,9 +259,9 @@
       "url": "https://timjansen.id/p/feed/post/21",
       "source": "Hacker News",
       "published": "2027-01-01T15:42:20+00:00",
-      "summary": "106 puntos · 57 comentarios",
+      "summary": "443 puntos · 253 comentarios",
       "themes": [],
-      "overload": 40
+      "overload": 35
     },
     {
       "id": "de5eaf2d5ad8",
@@ -165,21 +269,11 @@
       "url": "https://github.com/dimentary/dino-mp4",
       "source": "Hacker News",
       "published": "2027-01-01T15:29:57+00:00",
-      "summary": "6 puntos · 0 comentarios",
+      "summary": "93 puntos · 6 comentarios",
       "themes": [
         "modelos"
       ],
-      "overload": 43
-    },
-    {
-      "id": "59f3e36a791d",
-      "title": "We exposed customer account details on December 30",
-      "url": "https://37signals.com/notice/2026-12-30/post-mortem",
-      "source": "Hacker News",
-      "published": "2027-01-01T15:11:12+00:00",
-      "summary": "67 puntos · 20 comentarios",
-      "themes": [],
-      "overload": 40
+      "overload": 38
     },
     {
       "id": "5b127232d9d9",
@@ -187,31 +281,19 @@
       "url": "https://standardebooks.org/blog/public-domain-day-2027",
       "source": "Hacker News",
       "published": "2027-01-01T15:09:29+00:00",
-      "summary": "67 puntos · 9 comentarios",
+      "summary": "191 puntos · 35 comentarios",
       "themes": [],
-      "overload": 40
+      "overload": 35
     },
     {
       "id": "76827ba18788",
-      "title": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
       "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
       "source": "Hacker News",
       "published": "2027-01-01T15:04:49+00:00",
-      "summary": "207 puntos · 114 comentarios",
+      "summary": "470 puntos · 428 comentarios",
       "themes": [],
-      "overload": 40
-    },
-    {
-      "id": "9770fe21b9d3",
-      "title": "Agents Don't Hallucinate",
-      "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
-      "source": "Hacker News",
-      "published": "2027-01-01T13:40:26+00:00",
-      "summary": "10 puntos · 0 comentarios",
-      "themes": [
-        "agentes"
-      ],
-      "overload": 43
+      "overload": 35
     },
     {
       "id": "295548e2b100",
@@ -219,9 +301,9 @@
       "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
       "source": "Hacker News",
       "published": "2027-01-01T12:46:10+00:00",
-      "summary": "482 puntos · 104 comentarios",
+      "summary": "997 puntos · 217 comentarios",
       "themes": [],
-      "overload": 40
+      "overload": 35
     },
     {
       "id": "2e1d2af36023",
@@ -233,7 +315,17 @@
       "themes": [
         "miedo y ética"
       ],
-      "overload": 53
+      "overload": 48
+    },
+    {
+      "id": "7b6ef66586c8",
+      "title": "Open Game Master – Self hosted D&D server with AI dungeon master",
+      "url": "https://opengamemaster.com/",
+      "source": "Hacker News",
+      "published": "2027-01-01T01:22:38+00:00",
+      "summary": "82 puntos · 64 comentarios",
+      "themes": [],
+      "overload": 35
     },
     {
       "id": "f1ae40b8f953",
@@ -243,27 +335,7 @@
       "published": "2026-12-31T22:50:12+00:00",
       "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet",
       "themes": [],
-      "overload": 40
-    },
-    {
-      "id": "6503424f519c",
-      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-      "source": "Hacker News",
-      "published": "2026-12-31T22:05:10+00:00",
-      "summary": "206 puntos · 167 comentarios",
-      "themes": [],
-      "overload": 40
-    },
-    {
-      "id": "67cfbbb11d2d",
-      "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
-      "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
-      "source": "Hacker News",
-      "published": "2026-12-31T22:05:00+00:00",
-      "summary": "66 puntos · 12 comentarios",
-      "themes": [],
-      "overload": 40
+      "overload": 35
     },
     {
       "id": "0a9da094656c",
@@ -273,17 +345,7 @@
       "published": "2026-12-31T19:27:58+00:00",
       "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
       "themes": [],
-      "overload": 40
-    },
-    {
-      "id": "b412bfb8923d",
-      "title": "Humans will walk on the Moon again before HS2 is finished",
-      "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
-      "source": "Hacker News",
-      "published": "2026-12-31T19:26:24+00:00",
-      "summary": "150 puntos · 224 comentarios",
-      "themes": [],
-      "overload": 40
+      "overload": 35
     },
     {
       "id": "37ed4be5160f",
@@ -291,11 +353,11 @@
       "url": "https://river.ai/river-1-base",
       "source": "Hacker News",
       "published": "2026-12-31T18:35:42+00:00",
-      "summary": "993 puntos · 252 comentarios",
+      "summary": "1138 puntos · 273 comentarios",
       "themes": [
         "modelos"
       ],
-      "overload": 43
+      "overload": 38
     },
     {
       "id": "34c9f6034f0e",
@@ -307,49 +369,42 @@
       "themes": [
         "dinero"
       ],
-      "overload": 43
+      "overload": 38
     },
     {
-      "id": "d6da1f75ced8",
-      "title": "Claude Sift Beacon Evidence",
-      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "id": "0efbb822297e",
+      "title": "Unified PyTorch+Triton lib for 1-layer shared KV cache inference and training",
+      "url": "https://github.com/Zefan-Cai/LastKV",
       "source": "Hacker News",
-      "published": "2026-12-31T16:22:24+00:00",
-      "summary": "937 puntos · 614 comentarios",
-      "themes": [],
-      "overload": 35
-    },
-    {
-      "id": "acc028d93b2d",
-      "title": "Changing one word flips AI detector Pangram's verdict from 100% AI to human",
-      "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
-      "source": "Hacker News",
-      "published": "2026-12-31T15:09:57+00:00",
-      "summary": "54 puntos · 21 comentarios",
-      "themes": [],
-      "overload": 35
-    },
-    {
-      "id": "d59d8da9730c",
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "source": "Hacker News",
-      "published": "2026-12-31T15:01:25+00:00",
-      "summary": "1443 puntos · 493 comentarios",
+      "published": "2026-12-31T08:55:49+00:00",
+      "summary": "14 puntos · 0 comentarios",
       "themes": [
         "modelos"
       ],
       "overload": 38
     },
     {
-      "id": "b693adb911cd",
-      "title": "Claude’s office suite is a logical step toward workplace slopification",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "source": "The Verge",
-      "published": "2026-12-30T16:07:27+00:00",
-      "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery ",
+      "id": "2db4efc65a6f",
+      "title": "Turn your Mermaid architecture into claymotion",
+      "url": "https://suvirbhargav.github.io/claymaid/",
+      "source": "Hacker News",
+      "published": "2026-12-31T08:43:21+00:00",
+      "summary": "181 puntos · 18 comentarios",
       "themes": [],
       "overload": 35
+    },
+    {
+      "id": "bd9980bea664",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source": "Hugging Face",
+      "published": "2026-12-31T00:00:00+00:00",
+      "summary": "",
+      "themes": [
+        "regulación",
+        "agentes"
+      ],
+      "overload": 51
     },
     {
       "id": "fd4f1e2541cf",
@@ -391,7 +446,7 @@
       "url": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
       "source": "Hacker News",
       "published": "2026-12-30T04:35:53+00:00",
-      "summary": "153 puntos · 67 comentarios",
+      "summary": "188 puntos · 84 comentarios",
       "themes": [],
       "overload": 35
     },
@@ -404,19 +459,6 @@
       "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
       "themes": [],
       "overload": 35
-    },
-    {
-      "id": "bd9980bea664",
-      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "url": "https://huggingface.co/blog/agentic-resource-discovery",
-      "source": "Hugging Face",
-      "published": "2026-12-30T00:00:00+00:00",
-      "summary": "",
-      "themes": [
-        "regulación",
-        "agentes"
-      ],
-      "overload": 51
     },
     {
       "id": "38c697830291",
@@ -474,16 +516,6 @@
       "overload": 35
     },
     {
-      "id": "d8080bcd9340",
-      "title": "Nice Plaintext Formats",
-      "url": "https://aartaka.me/plaintext-formats.html",
-      "source": "Hacker News",
-      "published": "2026-12-29T15:18:35+00:00",
-      "summary": "166 puntos · 89 comentarios",
-      "themes": [],
-      "overload": 35
-    },
-    {
       "id": "410813efb31a",
       "title": "PlayStation has been training AI on your personal data for months",
       "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
@@ -494,26 +526,6 @@
         "modelos"
       ],
       "overload": 38
-    },
-    {
-      "id": "de418aee9d67",
-      "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
-      "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
-      "source": "Hacker News",
-      "published": "2026-12-29T13:33:18+00:00",
-      "summary": "143 puntos · 104 comentarios",
-      "themes": [],
-      "overload": 35
-    },
-    {
-      "id": "23e81d72554c",
-      "title": "Show HN: Uncraq – Put Humpty Dumpty back together with AI in the browser",
-      "url": "https://omalled.com/projects/apps/uncraq/",
-      "source": "Hacker News",
-      "published": "2026-12-29T00:28:19+00:00",
-      "summary": "33 puntos · 4 comentarios",
-      "themes": [],
-      "overload": 35
     },
     {
       "id": "758f553da310",
@@ -532,16 +544,6 @@
       "source": "TechCrunch",
       "published": "2026-12-28T21:27:00+00:00",
       "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "themes": [],
-      "overload": 35
-    },
-    {
-      "id": "20ef8f16fc8b",
-      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-      "source": "TechCrunch",
-      "published": "2026-12-28T20:33:01+00:00",
-      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
       "themes": [],
       "overload": 35
     }
